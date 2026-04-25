@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-gradient-dark text-white min-h-screen font-sans m-0 p-0;
+}
+
+.glass-card {
+  @apply bg-dark-card border border-white/10 shadow-xl backdrop-blur-md rounded-xl;
+}
+
+.btn-primary {
+  @apply bg-accent-blue hover:bg-accent-blue/80 text-white font-semibold py-2 px-4 rounded-lg transition-all duration-300;
+}
+
+.btn-cyan {
+  @apply bg-accent-cyan hover:bg-accent-cyan/80 text-black font-semibold py-2 px-4 rounded-lg transition-all duration-300;
+}
+
+.btn-emerald {
+  @apply bg-accent-emerald hover:bg-accent-emerald/80 text-white font-semibold py-2 px-4 rounded-lg transition-all duration-300;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-dark;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-dark-navy rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-accent-blue/50;
+}
